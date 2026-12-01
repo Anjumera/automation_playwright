@@ -1,0 +1,14 @@
+{
+  "baseUrl": "http://103.120.192.184:23786/zab-beh/login",
+  "reportUrl": "http://103.120.192.184:23786/zab-beh/zabcrystal",
+  "reportReadySelector": "",
+  "reportTimeoutSeconds": 100,
+  "reportOpenWaitSeconds": 10,
+  "users": [
+    { "userId": "BEHD-10611", "password": "", "year": "2026", "month": "6", "day": "1" },
+    { "userId": "BEHD-10613", "password": "", "year": "2026", "month": "7", "day": "1" },
+    { "userId": "BEHD-10622", "password": "", "year": "2026", "month": "4", "day": "1" },
+    { "userId": "BEHD-10623", "password": "", "year": "2026", "month": "7", "day": "1" },
+    { "userId": "BEHD-10627", "password": "", "year": "2026", "month": "5", "day": "1" }
+  ]
+}

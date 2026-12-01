@@ -1,0 +1,62 @@
+{
+  
+  "baseUrl": "http://103.209.41.146:9223/beh/login",
+   
+  "testCases": [
+    {
+  "name": "BEHD-10611 with doctor 10477",
+  "user": { "id": "BEHD-10611", "password": "" },
+  "patient": { "id": "102000716074" },
+  "doctor": { "id": "10477" },
+   "items": [
+    { "code": "100010", "qty": 80 },
+    { "code": "", "qty": 2 }
+  ]
+} ,
+    
+    
+    {
+      "name": "BEHD-10613 with doctor 10477",
+      "user": { "id": "BEHD-10613", "password": "" },
+      "patient": { "id": "102000716076" },
+      "doctor": { "id": "900001" },
+      "items": [
+    { "code": "100010", "qty": 100 },
+    { "code": "", "qty": 5}
+  ]
+    },
+    {
+      "name": "900001 with doctor 10477",
+      "user": { "id": "900001", "password": "" },
+      "patient": { "id": "102000716075" },
+      "doctor": { "id": "600099" },
+         "items": [
+    { "code": "100010", "qty": 100 },
+    { "code": "", "qty": 5}
+  ]
+    },
+
+    {
+      "name": "600099 with doctor 10477",
+      "user": { "id": "600099", "password": "" },
+      "patient": { "id": "102000716077" },
+      "doctor": { "id": "600098" },
+         "items": [
+    { "code": "100010", "qty": 100 },
+    { "code": "", "qty": 15 }
+  ]
+    },
+    
+    {
+      "name": "600098 with doctor 10477",
+      "user": { "id": "600098", "password": "" },
+      "patient": { "id": "102000716079" },
+      "doctor": { "id": "10477" },
+         "items": [
+    { "code": "100010", "qty": 150 },
+    { "code": "", "qty": 5 }
+  ]
+    }
+    
+  ]
+}

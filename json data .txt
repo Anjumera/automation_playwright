@@ -1,0 +1,203 @@
+
+/// appointment data
+
+{
+  "baseUrl": "http://172.20.20.99:8080/zab-beh/login",
+  "paidAmount": "100000",
+  "randomPatientCount": 3,
+  "randomDoctorSeed": "600",
+  "randomPatientSeed": "102000",
+  "skipOnMessages": [],
+  "replaceSkippedWithRandom": true,
+  "maxReplacements": 6,
+  "users": [
+    {
+      "userId": "BEH 029",
+      "doctors": ["600098"],
+      "patients": [ ""],
+      "randomPatientSeed": "1000"
+    },
+    {
+      "userId": "BEH 043",
+      "doctors": ["sakib"],
+      "patients": [  ""],
+      "randomPatientSeed": "1000"
+    },
+    {
+      "userId": "BEH 181",
+      "doctors": ["600099"],
+      "patients": [ ""],
+      "randomPatientSeed": "10020"
+    },
+    {
+      "userId": "BEH 219",
+      "doctors": [ "sakib" ],
+      "patients": [ ""],
+      "randomPatientSeed": "10020"
+    },
+    {
+      "userId": "BEH 260",
+      "doctors": ["900001"],
+      "patients": [""],
+      "randomPatientSeed": "1787"
+    },
+    {
+      "userId": "BEH 234",
+      "doctors": [ "sakib" ],
+      "patients": [""],
+      "randomPatientSeed": "1787"
+    },
+    {
+      "userId": "BEH 331",
+      "doctors": [ "600099"],
+      "patients": [ "" ],
+      "randomPatientSeed": "1787"
+    },
+    {
+      "userId": "BEHD-10717",
+      "doctors": ["sakib"],
+      "patients": [   ""],
+      "randomPatientSeed": "2000"
+    },
+    {
+      "userId": "BEHD-10718",
+      "doctors": [ "600098"],
+      "patients": [ ""  ],
+      "randomPatientSeed": "2000"
+    },
+    {
+      "userId": "BEHD-10760",
+      "doctors": ["10478"],
+      "patients": ["" ],
+      "randomPatientSeed": "2000"
+    },
+    {
+      "userId": "BEHD-10939",
+      "doctors": [  "600098" ],
+      "patients": [ "" ],
+      "randomPatientSeed": "5000"
+    },
+    {
+      "userId": "BEHD-11078",
+      "doctors": [ "900001" ],
+      "patients": [ ""],
+      "randomPatientSeed": "5000"
+    },
+    {
+      "userId": "BEHD-11079",
+      "doctors": [ "wasim" ],
+      "patients": [ "" ],
+      "randomPatientSeed": "5000"
+    },
+    {
+      "userId": "BEHD-11099",
+      "doctors": [ "10478" ],
+      "patients": [ ""],
+      "randomPatientSeed": "5000"
+    },
+    {
+      "userId": "BEH 006",
+      "doctors": [ "600098"],
+      "patients": [""],
+      "randomPatientSeed": "5678"
+    },
+    {
+      "userId": "BEH 007",
+      "doctors": [ "10478"],
+      "patients": ["" ],
+      "randomPatientSeed": "5678"
+    },
+    {
+      "userId": "BEH 031",
+      "doctors": ["600099" ],
+      "patients": [ "" ],
+      "randomPatientSeed": "5678"
+    },
+    {
+      "userId": "BEH 033",
+      "doctors": [  "wasim" ],
+      "patients": [ "" ],
+      "randomPatientSeed": "2345"
+    },
+    {
+      "userId": "BEH 035",
+      "doctors": [  "900001"],
+      "patients": [  ""],
+      "randomPatientSeed": "2345"
+    },
+    {
+      "userId": "BEH 039",
+      "doctors": [ "wasim"  ],
+      "patients": [ ""],
+      "randomPatientSeed": "2345"
+    }
+  ]
+}
+
+////Prescription data
+
+{
+  "baseUrl": "http://172.20.20.99:8080/zab-beh/login",
+  "user": { "id": "600099", "password": "" },
+  "hospitalId": "400002",
+
+  "cases": [
+    { "caseNo": "OPD-2026102560009904" }
+  ],
+
+  "history": {
+    "cc_txt": "Dimness of vision, Routine eye check up",
+    "eye_option": "Both",
+    "duration_txt": "2",
+    "unit_option": "Weeks",
+    "remarks_txt": "Gradual onset",
+    "allergies_txt": "No known allergy",
+    "medicalhistory_txt": "HTN, DM",
+    "unaidedright_txt": "6/12",
+    "unaidedleft_txt": "6/9",
+    "aidedright_txt": "6/6",
+    "aidedleft_txt": "6/6",
+    "main_xconjunctiva": "Normal",
+    "main_xconjunctivaleft": "Normal",
+    "main_xcornea": "Clear",
+    "main_xcornealeft": "Clear",
+    "main_xlens": "Early cataract",
+    "main_xlensleft": "Clear",
+    "main_xiop": "16",
+    "main_xiopleft": "15",
+    "note1": "Review with reports",
+    "optics": "No"
+  },
+
+  "prescription": {
+    "medications": [
+      { "code": "100019", "dose": "1 drop 4 times daily", "eye": "Both Eyes" },
+      { "code": "100020", "dose": "1 tablet after meal, 7 days", "eye": "" }
+    ],
+    "diagnosis": [
+      { "type": "Ocular Diagnosis", "code": "9A10", "typeDiagnosis": "Provisional", "eye": "Right Eye" }
+    ],
+    "investigations": [
+      { "code": "150811", "eye": "Both Eyes", "remarks": "Visual field check" }
+    ],
+    "surgical": [
+      { "code": "100026", "anesthesia": "Local Anesthesia", "eye": "Left Eye", "remarks": "Planned surgery", "counselling": "Explained risks and benefits" }
+    ],
+    "injections": [
+      { "code": "105711", "anesthesia": "Topical Anesthesia", "eye": "Right Eye", "remarks": "Anti-VEGF", "counselling": "Explained injection procedure" }
+    ],
+    "advice": [
+      "Use eye drops regularly",
+      "Avoid rubbing the eyes"
+    ],
+    "referral": {
+      "referTo": "600098",
+      "reason": "Retina opinion",
+      "referredBy": "600097",
+      "plan": "Review",
+      "comments": "Please evaluate",
+      "procedure": "None"
+    },
+    "followup": { "duration": "7", "unit": "Days", "note": "Come back after 7 days" }
+  }
+}

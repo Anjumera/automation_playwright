@@ -1,0 +1,14 @@
+{
+  "baseUrl": "http://103.120.192.184:23786/zab-beh/login",
+  "reportUrl": "http://103.120.192.184:23786/zab-beh/zabcrystal",
+  "reportReadySelector": "",
+  "reportTimeoutSeconds": 300,
+  "reportOpenWaitSeconds": 10,
+  "users": [
+    { "userId": "BEHD-10611", "password": "", "store": "CS001" },
+    { "userId": "BEHD-10613", "password": "", "store": "SS005" },
+    { "userId": "BEHD-10622", "password": "", "store": "SS001" },
+    { "userId": "BEHD-10623", "password": "", "store": "CS001" },
+    { "userId": "BEHD-10627", "password": "", "store": "SS007" }
+  ]
+}

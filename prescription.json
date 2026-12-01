@@ -1,0 +1,109 @@
+{
+  "baseUrl": "http://103.120.192.184:23786/zab-beh/login",
+  "hospitalId": "400002",
+
+  "users": [
+    { "id": "600099", "password": "" },
+     { "id": "900001", "password": "" },
+      { "id": "600098", "password": "" },
+       { "id": "D00481", "password": "" },
+       { "id": "D00521", "password": "" },
+       { "id": "D00541", "password": "" },
+       { "id": "D00562", "password": "" },
+       
+    { "id": "D00501", "password": "" }
+  ],
+
+  "alwaysSaveHistory": true,
+
+  "history": {
+    "cc_txt": "Dimness of vision, Comes for Evaluation",
+    "eye_option": "Both",
+    "duration_txt": "2",
+    "unit_option": "Weeks",
+    "remarks_txt": "remarks",
+    "allergies_txt": "allergies",
+    "medicalhistory_txt": "Kidney Disease, Blood Thinner",
+    "unaidedright_txt": ".8",
+    "unaidedleft_txt": ".9",
+    "pinholeright_txt": ".7",
+    "pinholeleft_txt": ".6",
+    "sphereright_txt": ".9",
+    "cylinderright_txt": ".9",
+    "axisright_txt": ".9",
+    "distanceacuityright_txt": ".9",
+    "sphereleft_txt": "/1",
+    "cylinderleft_txt": ".1",
+    "axisleft_txt": ".1",
+    "distanceacuityleft_txt": ".1",
+    "additionright_txt": ".3",
+    "nearaquityright_txt": ".3",
+    "additionleft_txt": ".7",
+    "nearaquityleft_txt": ".7",
+    "ctlens_txt": ".4",
+    "ctlensleft_txt": ".8",
+    "unifocal_txt": true,
+    "photocromatic_txt": true,
+    "white_txt": true,
+    "bluecut_txt": true,
+    "antireflection_txt": true,
+    "optics": "Yes",
+    "main_xconjunctiva": ".9",
+    "main_xirisleft": ".8",
+    "main_xcdratio": ".5",
+    "main_xocularleft": ".6",
+    "main_xiopleft": ".6",
+    "main_xocular": ".6",
+    "main_xeyelidleft": ".6",
+    "main_xcct": ".6"
+  },
+
+  "caseSections": [
+    {
+      "button": "GLAUCOMA", "prefix": "glaucoma_", "save": "#save-glaucoma",
+      "fields": {
+        "glaucoma_xac_txt": ".7",
+        "glaucoma_xcornealeft_txt": ".7",
+        "glaucoma_xiris_txt": ".3",
+        "glaucoma_xirisleft_txt": ".8",
+        "glaucoma_xpupil_txt": ".5"
+      }
+    },
+    {
+      "button": "LID", "prefix": "lid_", "save": "#save-lid",
+      "fields": {
+        "lid_xeyebrow_txt": ".7",
+        "lid_xeyebrowleft_txt": ".7",
+        "lid_xupperlid_txt": ".6",
+        "lid_xupperlidleft_txt": ".5",
+        "lid_xlowerlid_txt": ".5",
+        "lid_xlowerlidleft_txt": ".5",
+        "lid_xlidcrease_txt": ".6",
+        "lid_xlidcreaseleft_txt": ".6"
+      }
+    },
+    {
+      "button": "LASIK", "prefix": "lasik_", "save": "#save-lasik",
+      "fields": {
+        "lasik_xmedused_txt": ".9",
+        "lasik_xdesiredcorrection_txt": ".8",
+        "lasik_xopticalzone_txt": ".4",
+        "lasik_xtransitionzone_txt": ".7",
+        "lasik_xtotalablationdepth_txt": ".7"
+      }
+    }
+  ],
+
+  "prescription": {
+    "random": {
+      "medications": { "count": 1, "dose": "once daily", "eye": "Left Eye" },
+      "diagnosis": { "count": 1, "type": "Ocular Diagnosis", "typeDiagnosis": "Provisional", "eye": "Right Eye", "search": ["9A", "90"] },
+      "investigations": { "count": 1 },
+      "surgical": { "count": 1, "anesthesia": "General Anesthesia", "eye": "Left Eye" },
+      "injections": { "count": 1 }
+    },
+    "advice": ["advice"],
+    "referral": { "referTo": "900001" },
+    "followup": { "duration": "3", "unit": "Week" }
+  }
+}

@@ -1,0 +1,46 @@
+
+{
+  "baseUrl": "http://103.120.192.184:23786/zab-beh/login",
+  "testCases": [
+    {
+      "name": "BEHD-10955 with doctor 600098",
+      "user": { "id": "BEHD-10955", "password": "" },
+      "patient": { "id": "102000716772" },
+      "doctor": { "id": "600098" },
+      "items": [
+        { "code": "100104", "qty": 1 },
+    { "code": "100019", "qty": 250 }
+      ]
+    },
+    {
+      "name": "BEHD-10956 with doctor 600098",
+      "user": { "id": "BEHD-10956", "password": "" },
+      "patient": { "id": "102000716773" },
+      "doctor": { "id": "600098" },
+      "items": [
+        { "code": "100104", "qty": 1 },
+    { "code": "100019", "qty": 230 }
+      ]
+    },{
+      "name": "BEHD-10959 with doctor 600098",
+      "user": { "id": "BEHD-10959", "password": "" },
+      "patient": { "id": "102000716774" },
+      "doctor": { "id": "600098" },
+      "items": [
+
+        { "code": "100104", "qty": 1 },
+    { "code": "100019", "qty": 270 }
+      ]
+    },
+    {
+      "name": "BEHD-10967 with doctor 600098",
+      "user": { "id": "BEHD-10967", "password": "" },
+      "patient": { "id": "102000716775" },
+      "doctor": { "id": "600098" },
+      "items": [
+        { "code": "100104", "qty": 1 },
+    { "code": "100019", "qty": 250 }
+      ]
+    }
+  ]
+}

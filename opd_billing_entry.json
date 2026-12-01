@@ -1,0 +1,78 @@
+
+{
+  "baseUrl": "http://103.120.192.184:23786/zab-beh/login",
+  "testCases": [
+    {
+      "name": "BEHD-10955 with doctor 600098",
+      "user": { "id": "BEHD-10955", "password": "" },
+      "patient": { "id": "102000716772" },
+      "doctor": { "id": "600098" },
+      "items": [
+        { "code": "100144", "qty": 1 }
+      ]
+    },
+    {
+      "name": "BEHD-10956 with doctor 600098",
+      "user": { "id": "BEHD-10956", "password": "" },
+      "patient": { "id": "102000716773" },
+      "doctor": { "id": "600098" },
+      "items": [
+        { "code": "100144", "qty": 1 }
+      ]
+    },
+    {
+      "name": "BEHD-10959 with doctor 600098",
+      "user": { "id": "BEHD-10959", "password": "" },
+      "patient": { "id": "102000716774" },
+      "doctor": { "id": "600098" },
+      "items": [
+        { "code": "100144", "qty": 1 }
+      ]
+    },
+    {
+      "name": "BEHD-10967 with doctor 600098",
+      "user": { "id": "BEHD-10967", "password": "" },
+      "patient": { "id": "102000716775" },
+      "doctor": { "id": "600098" },
+      "items": [
+        { "code": "100144", "qty": 1 }
+      ]
+    },
+    {
+      "name": "BEHD-10969 with doctor 600098",
+      "user": { "id": "BEHD-10969", "password": "" },
+      "patient": { "id": "102000716776" },
+      "doctor": { "id": "600098" },
+      "items": [
+        { "code": "100144", "qty": 1 }
+      ]
+    },
+    {
+      "name": "BEHD-10970 with doctor 600098",
+      "user": { "id": "BEHD-10970", "password": "" },
+      "patient": { "id": "102000716824" },
+      "doctor": { "id": "600098" },
+      "items": [
+        { "code": "100144", "qty": 1 }
+      ]
+    },
+    {
+      "name": "BEHD-10971 with doctor 600098",
+      "user": { "id": "BEHD-10971", "password": "" },
+      "patient": { "id": "102000716822" },
+      "doctor": { "id": "600098" },
+      "items": [
+        { "code": "100144", "qty": 1 }
+      ]
+    },
+    {
+      "name": "BEHD-10975 with doctor 600098",
+      "user": { "id": "BEHD-10975", "password": "" },
+      "patient": { "id": "102000716823" },
+      "doctor": { "id": "600098" },
+      "items": [
+        { "code": "100144", "qty": 1 }
+      ]
+    }
+  ]
+}
